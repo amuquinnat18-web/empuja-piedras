@@ -7,6 +7,7 @@ import edu.masanz.da.ut4.vista.consola.GUI;
 public class Nivel {
 
     public Nivel(String titulo, String nivel, int numNivel) {
+
     }
 
     public Personaje buscarPersonaje() {
