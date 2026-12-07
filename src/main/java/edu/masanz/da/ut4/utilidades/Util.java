@@ -6,6 +6,7 @@ import edu.masanz.da.ut4.modelo.Nivel;
 public class Util {
 
     public static Nivel generarNivel(int n) {
+        Nivel nivel = null;
         int  idxDesde = 0;
         int  idxHasta = 0;
         String txtBloque = "";
@@ -13,8 +14,11 @@ public class Util {
             idxHasta = Const.NIVELES.indexOf("---");
             txtBloque = Const.NIVELES.substring(idxDesde,idxHasta);
             System.out.println(txtBloque);
+            String titulo = txtBloque.substring(txtBloque.indexOf('\n'));
+            String txtNivel = txtBloque.substring(txtBloque.indexOf('\n'));
+            nivel = new Nivel(titulo,txtNivel,n);
         }
-        return null;
+        return nivel;
     }
 
     public static int getTotalNiveles() {
