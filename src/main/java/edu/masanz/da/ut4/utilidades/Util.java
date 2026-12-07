@@ -8,7 +8,7 @@ public class Util {
     public static Nivel generarNivel(int n) {
         Nivel nivel = null;
         int  idxDesde = 0;
-        int  idxHasta = 0;
+        int  idxHasta = Const.NIVELES.length();
         String txtBloque = "";
         if (n == 1){
             idxHasta = Const.NIVELES.indexOf("---");
@@ -17,6 +17,10 @@ public class Util {
             String titulo = txtBloque.substring(txtBloque.indexOf('\n'));
             String txtNivel = txtBloque.substring(txtBloque.indexOf('\n'));
             nivel = new Nivel(titulo,txtNivel,n);
+        } else {
+            idxDesde = Const.NIVELES.indexOf("---");
+            idxDesde = Const.NIVELES.indexOf("---",idxDesde + 3);
+
         }
         return nivel;
     }
